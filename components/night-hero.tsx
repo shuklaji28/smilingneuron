@@ -6,13 +6,13 @@ import { Smile } from "./smile"
 
 /** Star field with a smile hidden in the dark. The pointer is the torch that finds it. */
 export function NightHero({ children }: { children: ReactNode }) {
-  const hero = useRef<HTMLElement>(null)
+  const torch = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
-    const el = hero.current
+    const el = torch.current
     if (!el) return
     el.style.setProperty("--smile-x", `${55 + Math.random() * 35}%`)
-    el.style.setProperty("--smile-y", `${15 + Math.random() * 60}%`)
+    el.style.setProperty("--smile-y", `${25 + Math.random() * 40}%`)
 
     const move = (e: PointerEvent) => {
       if (e.pointerType !== "mouse") return
@@ -20,13 +20,14 @@ export function NightHero({ children }: { children: ReactNode }) {
       el.style.setProperty("--x", `${e.clientX - box.left}px`)
       el.style.setProperty("--y", `${e.clientY - box.top}px`)
     }
-    el.addEventListener("pointermove", move)
-    return () => el.removeEventListener("pointermove", move)
+    // Listening on the window lets the light drift out of the hero instead of stopping at its edge.
+    window.addEventListener("pointermove", move)
+    return () => window.removeEventListener("pointermove", move)
   }, [])
 
   return (
-    <section ref={hero} className="hero">
-      <div className="torch" aria-hidden="true">
+    <section className="hero">
+      <div ref={torch} className="torch" aria-hidden="true">
         <Link href="/about" tabIndex={-1} className="hidden-smile">
           <Smile size={72} />
         </Link>

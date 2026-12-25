@@ -126,23 +126,25 @@ h3 {
 /* Hero */
 
 .hero {
-  --x: -400px;
-  --y: -400px;
-  --smile-x: 78%;
-  --smile-y: 40%;
+  --fade: linear-gradient(#000 calc(100% - 240px), transparent);
   position: relative;
   display: flex;
   align-items: center;
   min-height: min(68vh, 640px);
   padding-block: 72px;
-  overflow: hidden;
+}
+
+/* The sky runs behind the header and fades out below the hero, so it has no visible edge. */
+.hero::before,
+.torch {
+  position: absolute;
+  inset: -120px 0 -140px;
+  pointer-events: none;
 }
 
 .hero::before {
   content: "";
-  position: absolute;
-  inset: 0;
-  pointer-events: none;
+  mask-image: var(--fade);
   background-image:
     radial-gradient(1px 1px at 12% 22%, #fff9, transparent),
     radial-gradient(1px 1px at 31% 71%, #fff6, transparent),
@@ -204,14 +206,20 @@ h3 {
 
 @media (hover: hover) and (pointer: fine) {
   .torch {
+    --x: -400px;
+    --y: -400px;
+    --smile-x: 78%;
+    --smile-y: 40%;
     display: block;
-    position: absolute;
-    inset: 0;
-    background: radial-gradient(circle at var(--x) var(--y), #fff3, transparent 170px);
-    mask-image: radial-gradient(circle at var(--x) var(--y), #000 40px, transparent 170px);
+    background: radial-gradient(circle at var(--x) var(--y), #fff3, transparent 220px);
+    mask-image:
+      radial-gradient(circle at var(--x) var(--y), #000 40px, transparent 220px),
+      var(--fade);
+    mask-composite: intersect;
   }
 
   .hidden-smile {
+    pointer-events: auto;
     position: absolute;
     left: var(--smile-x);
     top: var(--smile-y);
