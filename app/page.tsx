@@ -37,6 +37,7 @@ export default function Home() {
         <p className="actions">
           <Link href={`/series/${featured.id}`}>Start with AI data quality</Link>
           <Link href="/blog">Browse the library</Link>
+          <Link href="/work-with-me">Work with me</Link>
         </p>
       </NightHero>
 
