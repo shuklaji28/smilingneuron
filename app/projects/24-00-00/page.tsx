@@ -1,3 +1,4 @@
+import { NightSky } from "@/components/night-sky"
 import { PostList } from "@/components/post-list"
 import { getSeriesPosts, readPage } from "@/lib/content"
 import { renderMarkdown } from "@/lib/markdown"
@@ -12,6 +13,7 @@ export const metadata = pageMetadata(
 export default function Project24() {
   return (
     <div className="wrap page">
+      <NightSky hide={["library"]} />
       <article className="article">
         <h1>Project 24:00:00</h1>
         <div

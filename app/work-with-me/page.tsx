@@ -1,3 +1,4 @@
+import { NightSky } from "@/components/night-sky"
 import { PostList } from "@/components/post-list"
 import { getWorkExamples, readPage } from "@/lib/content"
 import { renderMarkdown } from "@/lib/markdown"
@@ -20,6 +21,7 @@ function Contact() {
 export default function WorkWithMe() {
   return (
     <div className="wrap page">
+      <NightSky hide={["about"]} />
       <article className="article">
         <h1>Work with me</h1>
         <p className="lede">{site.pitch}</p>

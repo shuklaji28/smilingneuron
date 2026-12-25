@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import { NightSky } from "@/components/night-sky"
 import { PostList } from "@/components/post-list"
 import { getActiveTopics, getTopicPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
@@ -24,6 +25,7 @@ export default async function TopicPage({ params }: Props) {
   if (!topic) notFound()
   return (
     <div className="wrap page">
+      <NightSky hide={["work"]} />
       <h1>{topic.name}</h1>
       <p className="lede">{topic.description}</p>
       <PostList posts={getTopicPosts(topic.id)} />

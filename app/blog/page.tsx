@@ -1,4 +1,5 @@
 import { Library } from "@/components/library"
+import { NightSky } from "@/components/night-sky"
 import { PostRow } from "@/components/post-list"
 import { getActiveTopics, getPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
@@ -16,6 +17,7 @@ export default function LibraryPage() {
 
   return (
     <div className="wrap page">
+      <NightSky hide={["work"]} />
       <h1>Library</h1>
       <p className="lede">{description}</p>
       <Library

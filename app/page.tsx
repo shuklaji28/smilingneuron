@@ -1,6 +1,6 @@
 import Link from "next/link"
 import { JsonLd } from "@/components/json-ld"
-import { NightHero } from "@/components/night-hero"
+import { NightSky } from "@/components/night-sky"
 import { PostList } from "@/components/post-list"
 import { getActiveTopics, getPosts, getSeriesPosts, getTopicPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
@@ -31,15 +31,18 @@ export default function Home() {
           author: { "@type": "Person", name: site.author.name, url: site.author.url },
         }}
       />
-      <NightHero>
-        <h1>{site.name}</h1>
-        <p className="lede">{site.tagline}</p>
-        <p className="actions">
-          <Link href={`/series/${featured.id}`}>Start with AI data quality</Link>
-          <Link href="/blog">Browse the library</Link>
-          <Link href="/work-with-me">Work with me</Link>
-        </p>
-      </NightHero>
+      <NightSky hide={["about", "work"]} layout="hero" />
+      <section className="hero">
+        <div className="wrap hero-text">
+          <h1>{site.name}</h1>
+          <p className="lede">{site.tagline}</p>
+          <p className="actions">
+            <Link href={`/series/${featured.id}`}>Start with AI data quality</Link>
+            <Link href="/blog">Browse the library</Link>
+            <Link href="/work-with-me">Work with me</Link>
+          </p>
+        </div>
+      </section>
 
       <section className="wrap split">
         <div className="split-head">
