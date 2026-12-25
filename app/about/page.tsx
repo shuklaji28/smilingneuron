@@ -1,19 +1,23 @@
-import fs from "fs"
-import path from "path"
-import { marked } from "marked"
-export default function About() {
-  const filePath = path.join(process.cwd(), "content", "about.md")
-  const markdown = fs.readFileSync(filePath, "utf-8")
-  const html = marked(markdown)
+import { readPage } from "@/lib/content"
+import { renderMarkdown } from "@/lib/markdown"
+import { pageMetadata } from "@/lib/metadata"
 
+export const metadata = pageMetadata(
+  "/about",
+  "About",
+  "What smilingneuron is, and who writes it.",
+)
+
+export default function About() {
   return (
-    <main className="container">
-      <div className="content about-content">
-        <article
-            className="about-article"
-          dangerouslySetInnerHTML={{ __html: html }}
+    <div className="wrap page">
+      <article className="article">
+        <h1>About</h1>
+        <div
+          className="prose"
+          dangerouslySetInnerHTML={{ __html: renderMarkdown(readPage("pages/about")) }}
         />
-      </div>
-    </main>
+      </article>
+    </div>
   )
 }

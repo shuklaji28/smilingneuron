@@ -1,36 +1,40 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# smilingneuron
 
-## Getting Started
-
-First, run the development server:
+AI tools and ideas, tried, compared and explained. A Next.js site whose content is markdown files in this repo.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev     # http://localhost:3000
+npm run lint
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Add a post
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Copy `content/posts/_template.md` to `content/posts/your-slug.md`. The file name becomes the address: `/blog/your-slug`.
+2. Fill in the frontmatter and write the text below it. Start sections at `##`.
+3. Run `npm run build`. It stops with the file name if a field is missing or wrong.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Topics, series and formats are listed in `lib/taxonomy.ts`. A topic or series appears on the site once it has a post.
 
-## Learn More
+### Bring over a post from Medium
 
-To learn more about Next.js, take a look at the following resources:
+Posts that contain only frontmatter link out to their `originalUrl`. To host one here, paste its text below the frontmatter. The site then gives it its own page and every listing links there instead.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Once that page is live on the permanent domain, point Medium at it: edit the story, open More settings, then Advanced settings, tick "This story was originally published elsewhere", enter the new address, save, and publish.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Disclosure
 
-## Deploy on Vercel
+If a post was made with a company, set `disclosure`. The line appears on that post and wherever it is listed.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## For AI agents
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Generated from the same content, so there is nothing to maintain:
+
+- Markdown version of every page: add `.md` to the address, or send `Accept: text/markdown`
+- `/llms.txt`, `/rss.xml`, `/sitemap.xml`, `/robots.txt`
+- Article and breadcrumb structured data on every post
+
+## Domain
+
+Set `SITE_URL` (for example `https://example.com`) in the host's environment variables. Canonical links, the sitemap and feeds all use it. The default is `https://smilingneuron.vercel.app`.

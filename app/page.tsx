@@ -1,81 +1,84 @@
-"use client"
-
-import { useEffect, useState } from "react"
 import Link from "next/link"
+import { JsonLd } from "@/components/json-ld"
+import { NightHero } from "@/components/night-hero"
+import { PostList } from "@/components/post-list"
+import { getActiveTopics, getPosts, getSeriesPosts, getTopicPosts } from "@/lib/content"
+import { pageMetadata } from "@/lib/metadata"
+import { site } from "@/lib/site"
+import { series } from "@/lib/taxonomy"
+
+export const metadata = {
+  ...pageMetadata("/", site.name, site.tagline),
+  title: { absolute: `${site.name}: ${site.tagline}` },
+}
+
+const featured = series[0]
 
 export default function Home() {
-  const [pos, setPos] = useState<null | { top: string; left: string }>(null)
-
-
-  // Random emoji position on refresh
-  useEffect(() => {
-    const padding = 8 // percent
-
-    const top = Math.random() * (100 - padding * 2) + padding
-    const left = Math.random() * (100 - padding * 2) + padding
-
-    setPos({
-      top: `${top}%`,
-      left: `${left}%`,
-    })
-  }, [])
-
-  // Cursor tracking for torch
-  useEffect(() => {
-    const move = (e: MouseEvent) => {
-      document.documentElement.style.setProperty("--x", `${e.clientX}px`)
-      document.documentElement.style.setProperty("--y", `${e.clientY}px`)
-    }
-
-    window.addEventListener("mousemove", move)
-    return () => window.removeEventListener("mousemove", move)
-  }, [])
+  const featuredPosts = getSeriesPosts(featured.id).slice(0, 4)
+  const more = getPosts()
+    .filter((post) => post.series !== featured.id)
+    .slice(0, 5)
 
   return (
-    <main className="container">
-      <div className="cursor-glow" />
-      {/* Hidden clickable emoji */}
-      {pos && (
-        <Link
-          href="/about"
-          className="hidden-emoji"
-          style={{ top: pos.top, left: pos.left }}
-        >
-        🙂
-        </Link>
-      )}
-
-      {/* Main visible content */}
-      <div className="content">
-        <h1 className="title">smilingneuron</h1>
-
-        <p className="subtitle">
-          A quiet corner for ideas, experiments, and small tools around AI,
-          technology, and things that are still taking shape. Move your cursor and find the hidden smiling emoji to know more about the project.
+    <>
+      <JsonLd
+        data={{
+          "@type": "WebSite",
+          name: site.name,
+          url: site.url,
+          description: site.tagline,
+          author: { "@type": "Person", ...site.author, linkedin: undefined },
+        }}
+      />
+      <NightHero>
+        <h1>{site.name}</h1>
+        <p className="lede">{site.tagline}</p>
+        <p className="actions">
+          <Link href={`/series/${featured.id}`}>Start with AI data quality</Link>
+          <Link href="/blog">Browse the library</Link>
         </p>
+      </NightHero>
 
-        <div className="actions">
-          <a
-            href="https://www.linkedin.com/in/shresthshuklaji"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link"
-          >
-            Connect on LinkedIn
-          </a>
-
-          <span className="dot">•</span>
-
-          <a
-            href="https://uselessai.in"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="link muted"
-          >
-            More soon
-          </a>
+      <section className="wrap split">
+        <div className="split-head">
+          <h2>{featured.name}</h2>
+          <p>{featured.description}</p>
+          <Link href={`/series/${featured.id}`} className="text-link">
+            See the whole series
+          </Link>
         </div>
-      </div>
-    </main>
+        <PostList posts={featuredPosts} ordered />
+      </section>
+
+      <section className="wrap split">
+        <div className="split-head">
+          <h2>More from the library</h2>
+          <Link href="/blog" className="text-link">
+            Browse the library
+          </Link>
+        </div>
+        <PostList posts={more} />
+      </section>
+
+      <section className="wrap split">
+        <div className="split-head">
+          <h2>Topics</h2>
+        </div>
+        <ul className="rows">
+          {getActiveTopics().map((topic) => (
+            <li key={topic.id}>
+              <Link href={`/topics/${topic.id}`} className="row">
+                <span className="row-lead">{getTopicPosts(topic.id).length} pieces</span>
+                <span className="row-main">
+                  <span className="row-title">{topic.name}</span>
+                  <span className="row-description">{topic.description}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
   )
 }
