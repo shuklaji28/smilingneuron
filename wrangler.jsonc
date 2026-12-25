@@ -4,6 +4,8 @@
   "name": "smilingneuron",
   "main": "worker/index.ts",
   "compatibility_date": "2026-12-01",
+  // `wrangler preview` refuses to build pull requests without this, even when empty.
+  "previews": {},
   "assets": {
     "directory": "./out",
     "binding": "ASSETS",
