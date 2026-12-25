@@ -1,7 +1,9 @@
 export const site = {
   name: "smilingneuron",
   // The public address, without a trailing slash. Canonicals, sitemap and feeds follow it.
-  url: "https://smilingneuron.vercel.app",
+  url: "https://smilingneuron.com",
+  // From Cloudflare Web Analytics. It is public, not a secret. Empty turns tracking off.
+  analyticsToken: "",
   tagline: "I try AI tools, break a few, and write about what I learn.",
   pitch:
     "I help AI and data companies explain what they build, and help teams get their data ready for AI.",

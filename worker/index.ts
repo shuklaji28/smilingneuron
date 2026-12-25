@@ -1,10 +1,14 @@
-import { absoluteUrl } from "../lib/site"
+import { absoluteUrl, site } from "../lib/site"
 
 type Env = { ASSETS: { fetch: typeof fetch } }
 
 const worker = {
   async fetch(request: Request, env: Env) {
-    const { pathname, origin } = new URL(request.url)
+    const { hostname, pathname, origin, search } = new URL(request.url)
+    if (hostname === `www.${new URL(site.url).hostname}`) {
+      return Response.redirect(`${site.url}${pathname}${search}`, 301)
+    }
+
     const isMarkdownFile = pathname.endsWith(".md")
     const isPage = !pathname.split("/").at(-1)!.includes(".")
     const prefersMarkdown =

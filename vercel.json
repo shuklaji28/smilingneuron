@@ -1,0 +1,11 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "smilingneuron.vercel.app" }],
+      "destination": "https://smilingneuron.com/:path*",
+      "permanent": true
+    }
+  ]
+}

@@ -47,4 +47,10 @@ The site is static files plus a small Cloudflare Worker (`worker/index.ts`) that
 
 ## Domain
 
-Set `url` in `lib/site.ts`. Canonical links, the sitemap and feeds all use it.
+Set `url` in `lib/site.ts`. Canonical links, the sitemap and feeds all use it, and the worker sends `www` to it.
+
+`vercel.json` only sends the old `smilingneuron.vercel.app` address to the new one. Delete it once the Vercel project is gone.
+
+## Visitor numbers
+
+Page views use Cloudflare Web Analytics, which sets no cookies. Paste the site's token into `analyticsToken` in `lib/site.ts`. The numbers are under **Web Analytics** in the Cloudflare dashboard.
