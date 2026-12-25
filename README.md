@@ -42,3 +42,7 @@ Generated from the same content, so there is nothing to maintain:
 ## Domain
 
 Set `SITE_URL` (for example `https://example.com`) in the host's environment variables. Canonical links, the sitemap and feeds all use it. The default is `https://smilingneuron.vercel.app`.
+
+## Visitor numbers
+
+Page views use Vercel Web Analytics. Turn it on once under **Analytics** in the Vercel project, then deploy. It doesn't run locally.
