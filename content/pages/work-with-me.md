@@ -6,7 +6,7 @@ I use your product on a real task, then write about what happened. That could be
 - a blog that explains a hard idea in plain words
 - a small demo project people can run themselves
 
-I'll tell you what didn't work too. If I publish paid work here, it's labelled, and paying me doesn't buy a good review or a place in a ranking.
+I'll tell you what didn't work too. Paying me doesn't buy a good review or a place in a ranking.
 
 ## If you're getting your data ready for AI
 

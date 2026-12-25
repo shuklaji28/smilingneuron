@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 7
 tools: [Datagaps, Microsoft Fabric]
 originalUrl: https://uselessai.in/implementing-end-to-end-ai-powered-data-observability-for-microsoft-fabric-with-datagaps-1fb6e17bc920
-disclosure: "Written in collaboration with Datagaps."
 ---

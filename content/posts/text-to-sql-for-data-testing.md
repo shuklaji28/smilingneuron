@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 9
 tools: [Datagaps]
 originalUrl: https://uselessai.in/how-datagaps-text-to-sql-helps-data-testing-teams-write-sql-faster-4cdcd05de859
-disclosure: "Written in collaboration with Datagaps."
 ---

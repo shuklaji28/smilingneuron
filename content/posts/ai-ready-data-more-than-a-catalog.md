@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 3
 tools: [Datagaps, Microsoft Purview]
 originalUrl: https://uselessai.in/why-ai-ready-data-requires-more-than-a-data-catalog-29be15aac194
-disclosure: "Written in collaboration with Datagaps."
 ---

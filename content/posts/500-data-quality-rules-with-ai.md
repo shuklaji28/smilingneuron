@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 6
 tools: [Datagaps]
 originalUrl: https://uselessai.in/aggressive-data-quality-testing-with-500-data-quality-rules-generation-using-datagaps-a6594327d55c
-disclosure: "Written in collaboration with Datagaps."
 ---

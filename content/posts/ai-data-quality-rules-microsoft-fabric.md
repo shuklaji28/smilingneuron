@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 5
 tools: [Datagaps, Microsoft Fabric]
 originalUrl: https://uselessai.in/datagaps-fixes-the-broken-trust-layer-in-microsoft-fabric-ai-data-quality-rule-generation-53a23509736c
-disclosure: "Written in collaboration with Datagaps."
 ---

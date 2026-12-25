@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 4
 tools: [Microsoft Purview, Datagaps]
 originalUrl: https://uselessai.in/future-of-enterprise-data-trust-need-different-layers-for-governance-and-execution-1ce4cfb78e73
-disclosure: "Written in collaboration with Datagaps."
 ---

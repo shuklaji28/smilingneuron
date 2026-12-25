@@ -8,5 +8,4 @@ series: ai-data-quality
 seriesOrder: 8
 tools: [Datagaps, Microsoft Fabric]
 originalUrl: https://uselessai.in/end-to-end-data-migration-testing-for-microsoft-fabric-a-practical-enterprise-guide-using-fe9089a528df
-disclosure: "Written in collaboration with Datagaps."
 ---
