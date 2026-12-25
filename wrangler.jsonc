@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // Must match the project name in the Cloudflare dashboard, or the build fails.
+  "name": "smilingneuron",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // Paths that skip the worker don't count towards the free daily request limit.
+    "run_worker_first": ["/*", "!/_next/*", "!/*.txt"]
+  }
+}

@@ -1,4 +1,3 @@
-import { Analytics } from "@vercel/analytics/next"
 import type { Metadata, Viewport } from "next"
 import Link from "next/link"
 import type { ReactNode } from "react"
@@ -43,8 +42,6 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <a href="/llms.txt">For AI agents</a>
           </nav>
         </footer>
-        {/* The tracking script only exists on Vercel, so it would 404 anywhere else. */}
-        {process.env.VERCEL && <Analytics />}
       </body>
     </html>
   )

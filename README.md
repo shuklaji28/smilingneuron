@@ -39,10 +39,12 @@ Generated from the same content, so there is nothing to maintain:
 - `/llms.txt`, `/rss.xml`, `/sitemap.xml`, `/robots.txt`
 - Article and breadcrumb structured data on every post
 
+## Hosting
+
+The site is static files plus a small Cloudflare Worker (`worker/index.ts`) that serves the markdown versions. Settings are in `wrangler.jsonc`. Cloudflare builds with `npm run build` and deploys with `npx wrangler deploy` on every push to `main`.
+
+`npm run dev` doesn't run the worker. Use `npm run preview` to check the markdown addresses locally.
+
 ## Domain
 
-Set `SITE_URL` (for example `https://example.com`) in the host's environment variables. Canonical links, the sitemap and feeds all use it. The default is `https://smilingneuron.vercel.app`.
-
-## Visitor numbers
-
-Page views use Vercel Web Analytics. Turn it on once under **Analytics** in the Vercel project, then deploy. It doesn't run locally.
+Set `url` in `lib/site.ts`. Canonical links, the sitemap and feeds all use it.

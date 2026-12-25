@@ -17,8 +17,11 @@ type Props = { params: Promise<{ slug: string }> }
 
 export const dynamicParams = false
 
-export const generateStaticParams = () =>
-  getHostedPosts().map(({ slug }) => ({ slug }))
+/** A static export needs at least one path, so an empty blog builds a single not-found page. */
+export const generateStaticParams = () => {
+  const posts = getHostedPosts().map(({ slug }) => ({ slug }))
+  return posts.length > 0 ? posts : [{ slug: "none" }]
+}
 
 export async function generateMetadata({ params }: Props) {
   const post = getHostedPost((await params).slug)
