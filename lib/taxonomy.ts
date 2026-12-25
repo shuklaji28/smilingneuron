@@ -3,26 +3,31 @@ export const topics = [
     id: "data-quality",
     name: "Data quality and trust",
     description: "Can you trust your data enough to hand it to AI?",
+    ask: "Stuck on this with your own data?",
   },
   {
     id: "text-to-sql",
     name: "Text-to-SQL and data agents",
     description: "Asking a database questions in plain English, and why it goes wrong so often.",
+    ask: "Trying to get this working on your own database?",
   },
   {
     id: "agents",
     name: "AI agents and tools",
     description: "Agents and AI tools I've actually tried.",
+    ask: "Building an agent, or have a tool you want tested?",
   },
   {
     id: "models",
     name: "Models and inference",
     description: "Which model to use, and how to make it run faster.",
+    ask: "Trying to pick a model for your own project?",
   },
   {
     id: "notes",
     name: "Notes and opinions",
     description: "Random thoughts on where all this is going.",
+    ask: "Working on something in AI?",
   },
 ] as const
 

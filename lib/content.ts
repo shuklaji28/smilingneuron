@@ -140,7 +140,18 @@ export function getRelatedPosts(post: Post, limit = 3): Post[] {
     .slice(0, limit)
 }
 
-export const readPage = (file: "pages/about" | "projects/24-00-00") =>
+/** Shown on /work-with-me: two for tool companies, two for data teams. */
+const workExamples = [
+  "ai-data-quality-rules-microsoft-fabric",
+  "500-data-quality-rules-with-ai",
+  "ai-data-trust-score",
+  "why-text-to-sql-fails",
+]
+
+export const getWorkExamples = () =>
+  workExamples.flatMap((slug) => getPosts().find((post) => post.slug === slug) ?? [])
+
+export const readPage = (file: "pages/about" | "pages/work-with-me" | "projects/24-00-00") =>
   fs.readFileSync(path.join(contentDir, `${file}.md`), "utf-8").trim()
 
 export const formatDate = (date: string) =>

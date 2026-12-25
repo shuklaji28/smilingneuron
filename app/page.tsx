@@ -28,7 +28,7 @@ export default function Home() {
           name: site.name,
           url: site.url,
           description: site.tagline,
-          author: { "@type": "Person", ...site.author, linkedin: undefined },
+          author: { "@type": "Person", name: site.author.name, url: site.author.url },
         }}
       />
       <NightHero>
@@ -78,6 +78,18 @@ export default function Home() {
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="wrap split">
+        <div className="split-head">
+          <h2>Work with me</h2>
+        </div>
+        <div>
+          <p className="pitch">{site.pitch}</p>
+          <p className="actions">
+            <Link href="/work-with-me">See how we could work together</Link>
+          </p>
+        </div>
       </section>
     </>
   )

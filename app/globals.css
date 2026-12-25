@@ -313,6 +313,14 @@ h3 {
   }
 }
 
+.pitch {
+  max-width: 26em;
+  font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+  letter-spacing: -0.02em;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
 /* Inner pages */
 
 .page {
@@ -413,6 +421,10 @@ h3 {
 
 .series-note {
   margin-top: 56px;
+}
+
+.series-note + .series-note {
+  margin-top: 12px;
 }
 
 .related {

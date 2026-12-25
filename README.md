@@ -23,6 +23,10 @@ Posts that contain only frontmatter link out to their `originalUrl`. To host one
 
 Once that page is live on the permanent domain, point Medium at it: edit the story, open More settings, then Advanced settings, tick "This story was originally published elsewhere", enter the new address, save, and publish.
 
+### Edit the other pages
+
+The About and Work with me text is in `content/pages`. The pitch line and contact details are in `lib/site.ts`, and the line at the end of each post is `ask` in `lib/taxonomy.ts`.
+
 ### Disclosure
 
 If a post was made with a company, set `disclosure`. The line appears on that post and wherever it is listed.

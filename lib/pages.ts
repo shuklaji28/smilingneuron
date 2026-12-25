@@ -6,6 +6,7 @@ import {
   getPosts,
   getSeriesPosts,
   getTopicPosts,
+  getWorkExamples,
   postHref,
   readPage,
   type Post,
@@ -89,6 +90,18 @@ export function getPages(): Page[] {
       markdown: () => doc("About", "/about", absolutizeLinks(readPage("pages/about"))),
     },
     {
+      path: "/work-with-me",
+      markdown: () =>
+        doc(
+          "Work with me",
+          "/work-with-me",
+          site.pitch,
+          absolutizeLinks(readPage("pages/work-with-me")),
+          `## Some of my work\n\n${list(getWorkExamples())}`,
+          `## Contact\n\n- Email: ${site.author.email}\n- LinkedIn: ${site.author.linkedin}`,
+        ),
+    },
+    {
       path: "/projects/24-00-00",
       markdown: () =>
         doc(
@@ -123,6 +136,6 @@ export function llmsTxt() {
     "Every page is available as markdown: add `.md` to its address (`/index.md` for the homepage), or send `Accept: text/markdown`.",
     ...getActiveTopics().map((t) => `## ${t.name}\n\n${list(getTopicPosts(t.id))}`),
     `## Series\n\n${linkIndex("/series", getActiveSeries())}`,
-    `## More\n\n- [About](${absoluteUrl("/about")})\n- [Project 24:00:00](${absoluteUrl("/projects/24-00-00")})\n- [RSS](${absoluteUrl("/rss.xml")})`,
+    `## More\n\n- [About](${absoluteUrl("/about")})\n- [Work with me](${absoluteUrl("/work-with-me")}): ${site.pitch}\n- [Project 24:00:00](${absoluteUrl("/projects/24-00-00")})\n- [RSS](${absoluteUrl("/rss.xml")})`,
   ].join("\n\n") + "\n"
 }

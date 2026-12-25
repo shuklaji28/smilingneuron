@@ -90,6 +90,9 @@ export default async function PostPage({ params }: Props) {
             <Link href={`/series/${inSeries.id}`}>{inSeries.name}</Link>.
           </p>
         )}
+        <p className="series-note">
+          {topic.ask} <Link href="/work-with-me">Talk to me</Link>.
+        </p>
       </article>
       {related.length > 0 && (
         <section className="related">
