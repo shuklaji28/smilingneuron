@@ -1,6 +1,6 @@
 ---
 title: "Project 24:00:00: Using Automated Metadata Profiling to Build a Text-to-SQL Data Agent"
-description: "Making database metadata readable for a model without sending it the whole schema."
+description: "You can't paste a whole database into a prompt. So what do you send the model instead?"
 type: guide
 topic: text-to-sql
 published: "2026-03-02"

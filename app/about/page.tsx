@@ -5,7 +5,7 @@ import { pageMetadata } from "@/lib/metadata"
 export const metadata = pageMetadata(
   "/about",
   "About",
-  "What smilingneuron is, and who writes it.",
+  "Who I am, and what this site is for.",
 )
 
 export default function About() {

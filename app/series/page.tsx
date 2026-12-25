@@ -2,7 +2,7 @@ import Link from "next/link"
 import { getActiveSeries, getSeriesPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
 
-const description = "Longer subjects, split into pieces and put in reading order."
+const description = "Some topics need more than one post. Read these in order."
 
 export const metadata = pageMetadata("/series", "Series", description)
 

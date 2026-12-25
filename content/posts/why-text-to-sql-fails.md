@@ -1,6 +1,6 @@
 ---
 title: "Project 24:00:00: Why Text-to-SQL Systems Fail in Enterprises"
-description: "Context limits, messy schemas and missing business meaning: what breaks outside the demo."
+description: "The demo works great. Then you try it on 500 tables and it falls apart. Here's why."
 type: essay
 topic: text-to-sql
 published: "2026-02-27"

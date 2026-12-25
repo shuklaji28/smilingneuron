@@ -54,7 +54,7 @@ export function Library({
         <Filter label="Format" options={types} value={type} onChange={setType} />
       </div>
       <p className="visually-hidden" role="status">
-        {shown.length} {shown.length === 1 ? "piece" : "pieces"} shown
+        {shown.length} {shown.length === 1 ? "post" : "posts"} shown
       </p>
       {shown.length > 0 ? (
         <ul className="rows">
@@ -63,7 +63,7 @@ export function Library({
           ))}
         </ul>
       ) : (
-        <p className="empty">Nothing in this combination yet. Try another topic or format.</p>
+        <p className="empty">Nothing here yet. Try another topic or format.</p>
       )}
     </>
   )

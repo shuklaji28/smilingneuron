@@ -1,6 +1,6 @@
 ---
 title: "When Is Data Quality “Good Enough” for AI?"
-description: "Why AI-ready data needs use-case-specific quality thresholds, not a single DQ score."
+description: "There's no single score that says yes. It depends on what you want the AI to do."
 type: essay
 topic: data-quality
 published: "2026-09-08"

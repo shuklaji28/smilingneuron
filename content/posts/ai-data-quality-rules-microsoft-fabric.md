@@ -1,6 +1,6 @@
 ---
 title: "Datagaps Fixes the Broken Trust Layer in Microsoft Fabric"
-description: "Generating data quality rules for Fabric tables with AI, and checking what it wrote."
+description: "I asked AI to write data quality rules for Fabric. It did better than I expected, but you still have to read the SQL."
 type: guide
 topic: data-quality
 published: "2026-04-13"

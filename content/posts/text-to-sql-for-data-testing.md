@@ -1,6 +1,6 @@
 ---
 title: "How Datagaps Text-to-SQL Helps Data Testing Teams Write SQL Faster"
-description: "Writing SQL for data testing from prompts, and why a person still has to check it."
+description: "I used prompts to write my test queries. It's quicker, but I still had to run each one by hand to check it."
 type: guide
 topic: text-to-sql
 published: "2026-06-18"

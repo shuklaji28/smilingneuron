@@ -1,6 +1,6 @@
 ---
 title: "End-to-End AI-Powered Data Observability for Microsoft Fabric"
-description: "Where data quality checks stop and observability starts, set up on Fabric."
+description: "Quality checks catch the problems you already know about. This one is about catching the rest."
 type: guide
 topic: data-quality
 published: "2026-05-20"

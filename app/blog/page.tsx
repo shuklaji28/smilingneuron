@@ -4,7 +4,7 @@ import { getActiveTopics, getPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
 import { postTypes, type PostType } from "@/lib/taxonomy"
 
-const description = "Every essay, guide and comparison on smilingneuron, newest first."
+const description = "Everything on the site, newest first."
 
 export const metadata = pageMetadata("/blog", "Library", description)
 

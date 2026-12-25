@@ -1,6 +1,6 @@
 ---
 title: "What Is Happening in Text-to-SQL? Spider 2.0"
-description: "Why the original Spider benchmark got too easy, and what replaced it."
+description: "The old Spider benchmark got too easy and didn't look much like real work. Spider 2.0 is the harder one."
 type: essay
 topic: text-to-sql
 published: "2026-02-10"

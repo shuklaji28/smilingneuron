@@ -1,6 +1,6 @@
 ---
 title: "End-to-End Data Migration Testing for Microsoft Fabric"
-description: "A layered way to test a migration, starting with structure before touching the data."
+description: "Moving to Fabric? Check the table structure first, then worry about the data."
 type: guide
 topic: data-quality
 published: "2026-05-28"

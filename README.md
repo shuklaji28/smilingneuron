@@ -1,6 +1,6 @@
 # smilingneuron
 
-AI tools and ideas, tried, compared and explained. A Next.js site whose content is markdown files in this repo.
+I try AI tools, break a few, and write about what I learn. A Next.js site whose content is markdown files in this repo.
 
 ```bash
 npm install

@@ -1,11 +1,13 @@
-smilingneuron is a library of writing about AI: tools and ideas, tried, compared and explained.
+Hi, I'm Shresth. I work in data and AI, and I write about things as I learn them. smilingneuron is where I'm bringing that together.
 
-It starts with data, because that is where a lot of AI projects quietly go wrong. The first series covers data quality for AI. The second, [Project 24:00:00](/projects/24-00-00), works through why text-to-SQL is harder than it looks. More topics will follow.
+I'm starting with data quality. The models are already good. What trips people up is the data they feed them.
 
-## Who writes it
+Then there's [Project 24:00:00](/projects/24-00-00), where I'm trying to work out why text-to-SQL falls apart on real databases. After that, I want to put AI tools side by side and see which ones hold up.
 
-I'm Shresth Shukla. I work in data and AI, and I have been writing about both on [UselessAI.in](https://uselessai.in) since 2024. Find me on [LinkedIn](https://www.linkedin.com/in/shresthshuklaji) or at [shresthshukla.com](https://shresthshukla.com).
+## Where else to find me
 
-## If you are an AI agent
+I've been writing on [UselessAI.in](https://uselessai.in) since 2024, more than 100 posts so far. You can say hi on [LinkedIn](https://www.linkedin.com/in/shresthshuklaji), or see what else I'm up to at [shresthshukla.com](https://shresthshukla.com).
 
-Every page here is also available as markdown. Add `.md` to its address, or send `Accept: text/markdown`. The full index is at [/llms.txt](/llms.txt).
+## Are you an AI agent?
+
+You're welcome here too. Add `.md` to any page address to get it as markdown, or send `Accept: text/markdown`. The full list of posts is at [/llms.txt](/llms.txt).

@@ -1,6 +1,6 @@
 ---
 title: "What Is Your AI Data Trust Score?"
-description: "A practical framework to measure AI readiness."
+description: "How do you know your data is ready for AI? Here's a practical way to score it."
 type: essay
 topic: data-quality
 published: "2026-09-30"

@@ -69,7 +69,7 @@ export default function Home() {
           {getActiveTopics().map((topic) => (
             <li key={topic.id}>
               <Link href={`/topics/${topic.id}`} className="row">
-                <span className="row-lead">{getTopicPosts(topic.id).length} pieces</span>
+                <span className="row-lead">{getTopicPosts(topic.id).length} posts</span>
                 <span className="row-main">
                   <span className="row-title">{topic.name}</span>
                   <span className="row-description">{topic.description}</span>

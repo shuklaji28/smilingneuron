@@ -1,6 +1,6 @@
 ---
 title: "Future of Enterprise Data Trust Needs Different Layers for Governance and Execution"
-description: "Why defining what good data means and checking that it holds are two separate jobs."
+description: "One tool sets the rules, another checks that the data follows them. I look at how Purview and Datagaps fit together."
 type: essay
 topic: data-quality
 published: "2026-07-09"

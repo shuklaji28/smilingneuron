@@ -1,6 +1,6 @@
 ---
 title: "Aggressive Data Quality Testing with 500+ Rules"
-description: "How to generate data quality rules at scale using AI on enterprise datasets."
+description: "Can AI write hundreds of data quality rules for you? I tried it, and here's how I'd split up the tables."
 type: guide
 topic: data-quality
 published: "2026-06-29"

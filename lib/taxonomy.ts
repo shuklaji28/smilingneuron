@@ -2,27 +2,27 @@ export const topics = [
   {
     id: "data-quality",
     name: "Data quality and trust",
-    description: "Whether data is good enough for what AI is about to do with it.",
+    description: "Can you trust your data enough to hand it to AI?",
   },
   {
     id: "text-to-sql",
     name: "Text-to-SQL and data agents",
-    description: "Asking databases questions in plain language, and why it breaks.",
+    description: "Asking a database questions in plain English, and why it goes wrong so often.",
   },
   {
     id: "agents",
     name: "AI agents and tools",
-    description: "Agents and AI products, tested on real tasks.",
+    description: "Agents and AI tools I've actually tried.",
   },
   {
     id: "models",
     name: "Models and inference",
-    description: "Choosing, running and speeding up models.",
+    description: "Which model to use, and how to make it run faster.",
   },
   {
     id: "notes",
     name: "Notes and opinions",
-    description: "Shorter thoughts on where AI is heading.",
+    description: "Random thoughts on where all this is going.",
   },
 ] as const
 
@@ -31,13 +31,13 @@ export const series = [
     id: "ai-data-quality",
     name: "AI data quality",
     description:
-      "What makes data ready for AI, and how to check. The first four are frameworks. The rest are hands-on.",
+      "My posts on getting data ready for AI. The first four are the ideas, the rest are hands-on.",
   },
   {
     id: "project-24",
     name: "Project 24:00:00",
     description:
-      "A long look at how text-to-SQL systems are built, why they fail, and what holds up in production.",
+      "I'm trying to figure out why text-to-SQL keeps failing at real companies, and build something that works.",
   },
 ] as const
 

@@ -1,6 +1,6 @@
 ---
 title: "Why AI-Ready Data Requires More Than a Data Catalog"
-description: "Metadata tells you what data should be. It does not tell you whether the data is right."
+description: "A nicely documented table can still be full of duplicates and stale numbers. So what else do you need?"
 type: essay
 topic: data-quality
 published: "2026-07-30"
