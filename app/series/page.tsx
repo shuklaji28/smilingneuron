@@ -1,4 +1,5 @@
 import Link from "next/link"
+import { NightSky } from "@/components/night-sky"
 import { getActiveSeries, getSeriesPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
 
@@ -9,6 +10,7 @@ export const metadata = pageMetadata("/series", "Series", description)
 export default function SeriesIndex() {
   return (
     <div className="wrap page">
+      <NightSky hide={["library"]} />
       <h1>Series</h1>
       <p className="lede">{description}</p>
       <ul className="rows">

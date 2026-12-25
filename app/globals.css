@@ -126,25 +126,25 @@ h3 {
 /* Hero */
 
 .hero {
-  --fade: linear-gradient(#000 calc(100% - 240px), transparent);
-  position: relative;
   display: flex;
   align-items: center;
   min-height: min(68vh, 640px);
   padding-block: 72px;
 }
 
-/* The sky runs behind the header and fades out below the hero, so it has no visible edge. */
-.hero::before,
-.torch {
+/* The sky starts behind the header and fades out below the hero, so it has no visible edge. */
+.sky {
   position: absolute;
-  inset: -120px 0 -140px;
+  inset: 0 0 auto;
+  height: calc(min(68vh, 640px) + 224px);
   pointer-events: none;
+  mask-image: linear-gradient(#000 calc(100% - 240px), transparent);
 }
 
-.hero::before {
+.sky::before {
   content: "";
-  mask-image: var(--fade);
+  position: absolute;
+  inset: 0;
   background-image:
     radial-gradient(1px 1px at 12% 22%, #fff9, transparent),
     radial-gradient(1px 1px at 31% 71%, #fff6, transparent),
@@ -208,23 +208,20 @@ h3 {
   .torch {
     --x: -400px;
     --y: -400px;
-    --smile-x: 78%;
-    --smile-y: 40%;
     display: block;
-    background: radial-gradient(circle at var(--x) var(--y), #fff3, transparent 220px);
-    mask-image:
-      radial-gradient(circle at var(--x) var(--y), #000 40px, transparent 220px),
-      var(--fade);
-    mask-composite: intersect;
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at var(--x) var(--y), #fff3, transparent 150px);
+    mask-image: radial-gradient(circle at var(--x) var(--y), #000 40px, transparent 150px);
   }
 
-  .hidden-smile {
+  .hidden-emoji {
     pointer-events: auto;
     position: absolute;
-    left: var(--smile-x);
-    top: var(--smile-y);
-    color: #fff;
-    line-height: 0;
+    font-size: 60px;
+    line-height: 1;
+    text-decoration: none;
+    user-select: none;
   }
 }
 

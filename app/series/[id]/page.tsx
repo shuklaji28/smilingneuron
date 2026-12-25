@@ -1,5 +1,6 @@
 import Link from "next/link"
 import { notFound } from "next/navigation"
+import { NightSky } from "@/components/night-sky"
 import { PostList } from "@/components/post-list"
 import { getActiveSeries, getSeriesPosts } from "@/lib/content"
 import { pageMetadata } from "@/lib/metadata"
@@ -25,6 +26,7 @@ export default async function SeriesPage({ params }: Props) {
   if (!item) notFound()
   return (
     <div className="wrap page">
+      <NightSky hide={["work"]} />
       <h1>{item.name}</h1>
       <p className="lede">{item.description}</p>
       {item.id === "project-24" && (
