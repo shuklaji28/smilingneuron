@@ -1,7 +1,7 @@
 ---
 title: "Project 24:00:00: Why Text-to-SQL Systems Fail in Enterprises"
 description: "The demo works great. Then you try it on 500 tables and it falls apart. Here's why."
-type: essay
+type: blog
 topic: text-to-sql
 published: "2026-02-27"
 series: project-24

@@ -1,7 +1,7 @@
 ---
 title: "Post title"
 description: "One sentence that answers the main question of the post."
-type: essay            # essay, guide or comparison
+type: blog            # blog, guide or comparison
 topic: data-quality    # an id from lib/taxonomy.ts
 published: "2026-01-31"
 # updated: "2026-02-15"

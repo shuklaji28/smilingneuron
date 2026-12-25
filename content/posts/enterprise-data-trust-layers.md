@@ -1,7 +1,7 @@
 ---
 title: "Future of Enterprise Data Trust Needs Different Layers for Governance and Execution"
 description: "One tool sets the rules, another checks that the data follows them. I look at how Purview and Datagaps fit together."
-type: essay
+type: blog
 topic: data-quality
 published: "2026-07-09"
 series: ai-data-quality

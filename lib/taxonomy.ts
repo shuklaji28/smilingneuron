@@ -42,7 +42,7 @@ export const series = [
 ] as const
 
 export const postTypes = {
-  essay: "Essay",
+  blog: "Blog",
   guide: "Guide",
   comparison: "Comparison",
 } as const

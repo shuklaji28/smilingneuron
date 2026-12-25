@@ -1,7 +1,7 @@
 ---
 title: "What Is Your AI Data Trust Score?"
 description: "How do you know your data is ready for AI? Here's a practical way to score it."
-type: essay
+type: blog
 topic: data-quality
 published: "2026-09-30"
 series: ai-data-quality

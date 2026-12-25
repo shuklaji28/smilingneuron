@@ -1,7 +1,7 @@
 ---
 title: "Why AI-Ready Data Requires More Than a Data Catalog"
 description: "A nicely documented table can still be full of duplicates and stale numbers. So what else do you need?"
-type: essay
+type: blog
 topic: data-quality
 published: "2026-07-30"
 series: ai-data-quality
